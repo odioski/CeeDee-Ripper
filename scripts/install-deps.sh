@@ -124,6 +124,7 @@ main() {
       libgstreamer-plugins-base1.0-dev
       libadwaita-1-dev
       libdiscid-dev
+      libfuse2t64
       libgpgme-dev
       libgcrypt20-dev
       libcurl4-openssl-dev
